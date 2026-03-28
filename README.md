@@ -27,6 +27,9 @@ docker start rabbitmq
 #Open in the bowser : http://localhost:15672
 
 If you access as Hostname = "localhost";
+<img width="1919" height="880" alt="image" src="https://github.com/user-attachments/assets/e937a083-f02e-44e9-872b-29310c7131fe" />
+<img width="1918" height="935" alt="image" src="https://github.com/user-attachments/assets/6a55abd3-4307-4965-b01d-8dac61c16046" />
+
 
     {
         Username: guest
